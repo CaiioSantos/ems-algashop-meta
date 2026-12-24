@@ -160,7 +160,7 @@
       LS_ACCESS_KEY_ID: LSIQAAAAAAAAVNCBMPNSG
       LS_SECRET_ACCESS_KEY: test
       LS_REGION: us-east-1
-      SERVICES: s3 # ativa o serviço S3
+      SERVICES: s3,secretsmanager,ssm # ativa o serviço S3 e Secrets Manager
     volumes:
       - ./etc/aws/init.sh:/etc/localstack/init/ready.d/init-aws.sh
       - ./etc/aws:/etc/aws
